@@ -1,5 +1,20 @@
 ## Hi there 👋
 
+I'm EVA6811, just a student.
+
+I am studying programming and mathematics as I am interested.
+
+I plan to make it whenever I think of something fun.
+
+etc...
+
+### Fun fact 
+
+* I have two cats, Sanho(♂) & bree(♂)
+* I usually drink coffee or caffeinated beverages. 
+* etc...
+
+
 <!--
 **EVA6811/EVA6811** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
